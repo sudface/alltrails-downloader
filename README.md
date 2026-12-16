@@ -18,8 +18,11 @@ The below screenshot is for Microsoft Edge, though any similar browser will work
 ## Export a route
 
 1. Open a trail or custom route on `www.alltrails.com` and expand its main map.
-2. Click the pinned **AllTrails Route Exporter** icon.
+2. Click the pinned **AllTrails Route Exporter** extension icon.
 3. Choose **GPX**, **GeoJSON**, or **KML**. The file takes its name from the route URL and uses the extension for your chosen format.
+
+<img src="download1.jpg">
+<img src="download2.jpg">
 
 ## Troubleshooting
 
