@@ -4,7 +4,7 @@ Save an AllTrails trail or custom route as GPX, GeoJSON, or KML in your desktop 
 
 ## Install in Browser
 
-1. [Download the extension ZIP](./alltrails-route-exporter.zip?raw=true).
+1. [Download the extension ZIP](https://github.com/sudface/alltrails-downloader/archive/refs/heads/main.zip).
 2. Unzip it and move the extracted `alltrails-downloader` folder somewhere you’ll keep it permanently. The browser loads the extension from this folder.
 3. Type `about://extensions` in the address bar and press Enter.
 4. Turn on **Developer mode**, then click **Load unpacked**. Select the folder that directly contains `manifest.json`.
