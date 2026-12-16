@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Export AllTrails route</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="formats.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main aria-live="polite">
+    <p id="loading">Looking for a route…</p>
+    <section id="ready" hidden>
+      <h1>Export route</h1>
+      <p id="route-name"></p>
+      <div id="formats">
+        <button type="button" value="gpx">GPX</button>
+        <button type="button" value="geojson">GeoJSON</button>
+        <button type="button" value="kml">KML</button>
+      </div>
+      <p id="status" role="status" hidden></p>
+    </section>
+    <section id="missing" hidden>
+      <h1>No map detected</h1>
+      <p>Ensure you are on the page with the main expanded map view, then click the extension icon again.</p>
+      <img src="expanded-map-bad.jpg" alt="Main expanded map view example">
+      <img src="expanded-map-good.jpg" alt="Main expanded map view example">
+    </section>
+  </main>
+</body>
+</html>
