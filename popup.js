@@ -17,6 +17,7 @@ async function openPopup() {
     return;
   }
   const { geojson, filename } = route;
+  drawOverview(document.querySelector("#overview"), geojson);
   document.querySelector('#route-name').textContent = geojson.properties?.name || filename;
   document.querySelector('#ready').hidden = false;
   for (const button of document.querySelectorAll('button[value]')) {

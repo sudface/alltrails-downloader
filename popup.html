@@ -5,6 +5,7 @@
   <title>Export AllTrails route</title>
   <link rel="stylesheet" href="popup.css">
   <script src="formats.js" defer></script>
+  <script src="overview.js" defer></script>
   <script src="popup.js" defer></script>
 </head>
 <body>
@@ -13,6 +14,7 @@
     <section id="ready" hidden>
       <h1>Export route</h1>
       <p id="route-name"></p>
+      <canvas id="overview" width="552" height="300" role="img" aria-label="North-up overview of the detected route"></canvas>
       <div id="formats">
         <button type="button" value="gpx">GPX</button>
         <button type="button" value="geojson">GeoJSON</button>

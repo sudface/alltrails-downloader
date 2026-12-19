@@ -7,3 +7,4 @@ button { flex: 1; padding: 9px 0; border: 0; border-radius: 6px; background: #19
 button:hover { background: #124432; }
 button:focus-visible { outline: 3px solid #9a6416; outline-offset: 2px; }
 img { display: block; margin-top: 14px; width: 100%; height: auto; max-height: 350px; object-fit: contain; }
+#overview { display: block; width: 100%; height: auto; margin-top: 12px; border-radius: 6px; background: #edf3ef; }
